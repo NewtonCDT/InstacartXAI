@@ -1,0 +1,6 @@
+*.db
+*.joblib
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+U3_XAI/analisis_xai.py

@@ -1,0 +1,2 @@
+﻿Modelo,Registros_test,Predictores,Tasa_recompra,Probabilidad_media,Brier_score,Muestra_PDP,Curvas_ICE,Semilla
+LightGBM optimizado,1876848,11,0.10036081771139697,0.39573734756673384,0.18084057256450667,1000,50,42
